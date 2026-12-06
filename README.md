@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <img src="docs/banner.svg" alt="FiveM Whitelist Bot" width="100%">
 </div>
 
