@@ -1,0 +1,49 @@
+{
+  "guildId": "",
+  "brand": {
+    "name": "Tu Servidor",
+    "color": "#8B5CF6",
+    "footer": "Whitelist System · AlezzinMontana.DLL"
+  },
+  "roles": {
+    "whitelist": "",
+    "staff": ""
+  },
+  "channels": {
+    "applications": "",
+    "logs": "",
+    "status": ""
+  },
+  "wl": {
+    "requirements": [
+      "Tener micrófono y Discord activo.",
+      "Conocer y respetar las normas del servidor.",
+      "Tener una edad mínima de 16 años.",
+      "No tener sanciones graves activas."
+    ],
+    "cooldownHours": 24
+  },
+  "server": {
+    "name": "Tu Servidor",
+    "description": "Servidor de rol · Economía · Eventos",
+    "browserUrl": "https://cfx.re/join/xxxxxx",
+    "joinUrl": "https://cfx.re/join/xxxxxx",
+    "connectCommand": "connect 0.0.0.0:30120",
+    "cfxCode": "",
+    "maxClients": 128,
+    "restarts": [
+      "05:00",
+      "17:00"
+    ],
+    "timezone": "Europe/Madrid",
+    "image": "",
+    "thumbnail": ""
+  },
+  "discord": {
+    "inviteUrl": ""
+  },
+  "status": {
+    "intervalMs": 60000,
+    "autoPost": true
+  }
+}

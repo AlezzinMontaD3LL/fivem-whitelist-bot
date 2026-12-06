@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Vista previa del panel de whitelist en Discord">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1F22"/>
+      <stop offset="0.6" stop-color="#2B2D31"/>
+      <stop offset="1" stop-color="#1A1030"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.025"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <text x="64" y="58" fill="#8B8FA3" font-family="Consolas, monospace" font-size="13" letter-spacing="4">VISTA PREVIA · DISCORD</text>
+  <text x="1216" y="58" text-anchor="end" fill="#6F7488" font-family="Consolas, monospace" font-size="12">by AlezzinMontana.DLL</text>
+
+  <!-- Bot message -->
+  <g>
+    <circle cx="116" cy="132" r="24" fill="#8B5CF6"/>
+    <text x="116" y="140" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="18" font-weight="700">W</text>
+    <text x="156" y="126" fill="#F2F3F5" font-family="Segoe UI, Arial" font-size="17" font-weight="700">Whitelist Bot</text>
+    <rect x="290" y="112" width="44" height="18" rx="4" fill="#5865F2"/>
+    <text x="312" y="125" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="10" font-weight="700">BOT</text>
+    <text x="346" y="126" fill="#949BA4" font-family="Segoe UI, Arial" font-size="13">hoy a las 20:00</text>
+
+    <!-- Embed -->
+    <rect x="156" y="150" width="820" height="474" rx="10" fill="#2B2D31" stroke="#1E1F22"/>
+    <rect x="156" y="150" width="6" height="474" rx="3" fill="#8B5CF6"/>
+
+    <text x="188" y="192" fill="#F2F3F5" font-family="Segoe UI, Arial" font-size="21" font-weight="700">🏁 Solicitud de Whitelist</text>
+    <text x="188" y="222" fill="#DBDEE1" font-family="Segoe UI, Arial" font-size="15">¿Quieres formar parte de <tspan font-weight="700">Tu Servidor</tspan>?</text>
+    <text x="188" y="244" fill="#DBDEE1" font-family="Segoe UI, Arial" font-size="15">Completa el formulario y el staff revisará tu solicitud.</text>
+
+    <text x="188" y="286" fill="#F2F3F5" font-family="Segoe UI, Arial" font-size="14" font-weight="700">📌 Requisitos</text>
+    <text x="188" y="310" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ Tener micrófono y Discord activo.</text>
+    <text x="188" y="331" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ Conocer y respetar las normas del servidor.</text>
+    <text x="188" y="352" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ Tener una edad mínima de 16 años.</text>
+    <text x="188" y="373" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ No tener sanciones graves activas.</text>
+
+    <text x="188" y="416" fill="#F2F3F5" font-family="Segoe UI, Arial" font-size="14" font-weight="700">📝 Cómo solicitarlo</text>
+    <text x="188" y="440" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ 1. Pulsa el botón Solicitar WL.</text>
+    <text x="188" y="461" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ 2. Rellena el formulario con sinceridad.</text>
+    <text x="188" y="482" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ 3. Espera la respuesta del staff por privado.</text>
+
+    <text x="188" y="525" fill="#F2F3F5" font-family="Segoe UI, Arial" font-size="14" font-weight="700">⏳ Tiempo de revisión</text>
+    <text x="188" y="549" fill="#B5BAC1" font-family="Segoe UI, Arial" font-size="14">▸ Normalmente menos de 24 horas.</text>
+
+    <text x="188" y="598" fill="#949BA4" font-family="Segoe UI, Arial" font-size="12">Whitelist System · AlezzinMontana.DLL</text>
+
+    <!-- Button -->
+    <rect x="188" y="636" width="168" height="38" rx="5" fill="#5865F2"/>
+    <text x="272" y="661" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial" font-size="14" font-weight="600">📝  Solicitar WL</text>
+  </g>
+
+  <text x="64" y="688" fill="#5C6070" font-family="Consolas, monospace" font-size="12">Panel generado con /wl panel · Discord.js 14</text>
+</svg>
