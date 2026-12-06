@@ -45,7 +45,7 @@
 ## Instalación
 
 ```bash
-git clone https://github.com/DevAlezzinMontana/fivem-whitelist-bot.git
+git clone https://github.com/AlezzinMontaD3LL/fivem-whitelist-bot.git
 cd fivem-whitelist-bot
 npm install
 ```
@@ -262,6 +262,6 @@ Distribuido bajo licencia **MIT**. Consulta [LICENSE](LICENSE).
 
 **© 2026 AlezzinMontana.DLL**
 
-Hecho por [AlezzinMontana.DLL](https://github.com/DevAlezzinMontana)
+Hecho por [AlezzinMontana.DLL](https://github.com/AlezzinMontaD3LL)
 
 </div>
